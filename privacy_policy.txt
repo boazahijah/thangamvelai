@@ -1,0 +1,37 @@
+# Privacy Policy
+
+**Last updated: December 12, 2025**
+
+**Thangam Vilai** ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how your information is collected, used, and disclosed by Thangam Vilai. This Privacy Policy applies to our mobile application "Thangam Vilai".
+
+## 1. Information Collection
+
+### Personal Data
+We do **not** collect, store, or transmit any personal identification information (PII) such as your name, email, or phone number explicitly.
+
+### Asset Portfolio Data
+The "Asset Portfolio" feature stores your potential gold/silver asset details (weight, type, name) **locally on your device** using secure local storage (SharedPreferences). This data is **never** uploaded to our servers or shared with third parties. It remains strictly on your phone.
+
+### Usage Data & Diagnostics
+The app may collect anonymous usage data via **Firebase Analytics** to improve stability (e.g., crash logs).
+
+## 2. Third-Party Services
+
+This app uses third-party services that may collect information used to identify you (Advertising ID).
+
+*   **Google AdMob**: Used to display advertisements. AdMob may use your device's advertising ID to show personalized ads.
+    *   [Link to AdMob Privacy Policy](https://support.google.com/admob/answer/6128543?hl=en)
+*   **Google Firebase Messaging**: Used to deliver price alerts.
+    *   [Link to Firebase Privacy Policy](https://firebase.google.com/support/privacy)
+
+## 3. Permissions
+
+*   **Internet**: Required to fetch live gold prices and load ads.
+*   **Notifications**: Required to send daily price updates.
+
+## 4. Children’s Privacy
+These Services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13.
+
+## 5. Contact Us
+If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at:
+**inboxmeanytyme@gmail.com**
